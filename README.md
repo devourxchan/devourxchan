@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="1280" height="742" alt="image" src="https://github.com/user-attachments/assets/d802f64d-d7e6-48d8-b2fc-269d60113b77" />
+
 
 <!--
 **devourxchan/devourxchan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
